@@ -1,8 +1,4 @@
-/*
- * Минимальная логика модального окна (<dialog>).
- * КР №1 оценивается как HTML/CSS-проект — JS используется только
- * для открытия и закрытия модалки. Без JS кнопка-ссылка ведёт на order.html.
- */
+// Открытие и закрытие модального окна (<dialog>)
 document.addEventListener('DOMContentLoaded', () => {
   // Открытие: элемент с атрибутом data-modal-open="id-модалки"
   document.querySelectorAll('[data-modal-open]').forEach((trigger) => {
